@@ -1,0 +1,20 @@
+body{
+    background-color: burlywood;
+}
+img{
+    width: 350px;left: 150px;
+}
+p{
+    font-size: 24px;
+}
+title{
+    font-size: 50px;
+}
+h1{
+    text-align: center;
+    color:cornflowerblue;
+}
+.h5{
+    font-size: 24px;
+    text-align: center;
+}
